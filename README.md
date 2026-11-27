@@ -18,9 +18,11 @@ backend engg // ai/ml // low level design //
 &nbsp;
    
 <div align="center">
-  try `curl -L rustyn.me` 
-
+    try:
+    <code>curl -L rustyn.me</code>
+  </div>
 </div>
+
 
 </samp>
 
