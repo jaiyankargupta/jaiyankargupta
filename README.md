@@ -14,7 +14,17 @@ backend engg // ai/ml // low level design //
 <a target="_blank" href="https://rustyn.vercel.app"><strong>website</strong></a>  | <a target="_blank"  href="https://www.linkedin.com/in/jaiyankargupta/"><strong>linkedin</strong></a>  | <a target="_blank" href="https://x.com/jaiyankargupta"><strong>x (twitter)</strong></a>  | <a target="_blank" href="mailto:jaiyankargupta@proton.me"><strong>email</strong></a>
    </div>
 
+   &nbsp;
+&nbsp;
+   
+<div align="center">
+  try `curl -L rustyn.me` 
+
+</div>
+
 </samp>
+
+
 
 </div>
 
